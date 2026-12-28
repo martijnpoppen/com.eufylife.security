@@ -1,1 +1,1 @@
-Eufy migration can break notifications, images and streaming. High memory usage can also crash/restart the app. Info: https://tinyurl.com/eufy-homey-info
+New app in beta: Anker Eufy. Join: https://tinyurl.com/anker-eufy-homey

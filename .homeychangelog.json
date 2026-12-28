@@ -1762,5 +1762,8 @@
   },
   "3.42.8": {
     "en": "FIX: devices unavailable and login failing after another Eufy API change"
+  },
+  "3.42.9": {
+    "en": "The successor to this app, Anker Eufy, is now in open beta. This app keeps working. How to join: https://tinyurl.com/anker-eufy-homey"
   }
 }
