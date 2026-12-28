@@ -1,3 +1,1 @@
-The successor to this app, Anker Eufy, is now in open beta: cameras, doorbells, HomeBases, locks, sensors and robot vacuums in one app, without a second eufy account. Want to help test? You can run it next to this app, which keeps working. It is a beta, so expect bugs. How to join: https://tinyurl.com/anker-eufy-homey
-
-Known issues: Eufy migration can break notifications, images and streaming. High memory usage can also crash/restart the app. Info: https://tinyurl.com/eufy-homey-info
+New app in beta: Anker Eufy. Join: https://tinyurl.com/anker-eufy-homey - Known issues: https://tinyurl.com/eufy-homey-info
