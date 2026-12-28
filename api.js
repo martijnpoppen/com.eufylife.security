@@ -62,6 +62,7 @@ module.exports = {
             id: homey.manifest.id,
             name: 'Eufy Security',
             version: homey.manifest.version,
+            deprecated: true,
             successor: SUCCESSOR_ID,
             devices: countDevices(homey)
         };

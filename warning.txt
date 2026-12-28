@@ -1,1 +1,1 @@
-New app in beta: Anker Eufy. Join: https://tinyurl.com/anker-eufy-homey
+This app is deprecated. Move to Anker Eufy: https://homey.app/a/com.eufy/
